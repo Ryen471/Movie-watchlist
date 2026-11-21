@@ -231,3 +231,25 @@ p{
    
 
 }
+
+@media(max-width:440px){
+    .title,
+    .text{
+        font-size:1rem;
+    }
+
+    .search-btn{
+        margin-right: 1em;
+    }
+
+    .film-icon{
+        font-size: 6rem;
+    }
+
+    .film-icon p{
+        font-size: 0.6rem;
+        color: #c7c9cd;
+    }
+
+
+}
