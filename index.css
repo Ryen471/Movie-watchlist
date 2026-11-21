@@ -241,13 +241,17 @@ p{
 .movie-timestamp{
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    gap:0.5rem;
 }
 
-.movie-title,
+.movie-title{
+    font-size: 0.5;
+    font-weight: 500;
+}
 .movie-genre,
-.movie-length{
-    font-size: 0.7rem;
+.movie-length,
+.rating{
+    font-size: 0.5rem;
 }
 
 .add-movie-btn,

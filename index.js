@@ -12,11 +12,9 @@ let watchlistItemObj = JSON.parse(localStorage.getItem('watchlist')) || []
 movies.addEventListener('click',(e)=>{
     if(e.target.dataset.watchlist){
        let uniqueID =e.target.dataset.watchlist 
-        console.log(uniqueID)
         addToWatchList(uniqueID)
     }
     else if(e.target.dataset.watchlistremove){
-        console.log(e.target.dataset.watchlistremove)
         let removeid=e.target.dataset.watchlistremove
         removewatchList(removeid)
     }
@@ -66,7 +64,8 @@ async function fetchHandler(){
         const movieTitle=movieData.Title
          const rating=movieData.imdbRating
          const length=movieData.Runtime
-         const movieGenre=movieData.Genre
+         //.split converts string to array of string and taking the array element till index 3
+         const movieGenre=movieData.Genre.split(',').slice(0,3)
          const plot=movieData.Plot
          const moviePoster=movieData.Poster
          const imdbID=movieData.imdbID
@@ -94,7 +93,7 @@ function renderMovies(movieTitle,rating,length,movieGenre,plot,moviePoster,imdbI
      <p class='movie-genre'>${movieGenre}</p>
      <div class='add-movie'>
      <i class="fa-solid fa-circle-plus watchlist-icon"></i>
-     <button type='button' class='add-movie-btn id='watchlist-btn' data-watchlist=${imdbID}>watchlist</button>
+     <button type='button' class='add-movie-btn id='watchlist-btn' data-watchlist="${imdbID}">watchlist</button>
      </div>
      </div>
      <p class='movie-plot'>${plot}</p>
@@ -131,7 +130,7 @@ function toggleHandler(){
     title.textContent = 'Find Your Film'
     navigation.textContent = 'My Watchlist'
     document.getElementById('search-movie').style.display=''
-    movies.innerHTML=htmlTemplate || `<i class="fa-solid fa-film film-icon"><p>Start exploring</p></i>`
+    movies.innerHTML=htmlTemplate||`<i class="fa-solid fa-film film-icon"> <p>Start exploring</p></i>`
      
 
   }
@@ -158,7 +157,7 @@ function rendermywatchlist(){
      <p class='movie-genre'>${val.Genre}</p>
      <div class='add-movie'>
     <i class="fa-solid fa-circle-minus watchlist-icon"></i>
-     <button type='button' class='remove-movie-btn id='watchlist-btn' data-watchlistremove=${val.imdbID}>remove</button>
+     <button type='button' class='remove-movie-btn id='watchlist-btn' data-watchlistremove="${val.imdbID}">remove</button>
      </div>
      </div>
      <p class='movie-plot'>${val.Plot}</p>
