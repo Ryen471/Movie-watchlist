@@ -251,5 +251,11 @@ p{
         color: #c7c9cd;
     }
 
+    .movie-card{
+    border-bottom: 1.5px solid #E5E7EB;
+    padding:2.5em 6.25em;
+    gap:2rem;
+}
+
 
 }
