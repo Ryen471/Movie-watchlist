@@ -8,8 +8,8 @@ A movie discovery and watchlist application built with **HTML, CSS, and Vanilla 
 
 ## 📸 Screenshots
 
-### Home page and watchlist
-![Movie Watchlist home page and watchlist](screenshots/home-and-watchlist.png)
+### Personal watchlist
+![Personal movie watchlist with remove buttons](screenshots/home-and-watchlist.png)
 
 ### Search results
 ![Movie search results](screenshots/search-results.png)
