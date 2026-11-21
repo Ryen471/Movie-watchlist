@@ -8,13 +8,16 @@ A movie discovery and watchlist application built with **HTML, CSS, and Vanilla 
 
 ## 📸 Screenshots
 
-### Personal watchlist
-![Personal movie watchlist with remove buttons](screenshots/home-and-watchlist.png)
-
 ### Search results
+
 ![Movie search results](screenshots/search-results.png)
 
 ### Personal watchlist
+
+![Personal movie watchlist with remove buttons](screenshots/home-and-watchlist.png)
+
+### Personal watchlist
+
 ![Personal movie watchlist](screenshots/watchlist.png)
 
 ## ✨ Features
@@ -30,15 +33,15 @@ A movie discovery and watchlist application built with **HTML, CSS, and Vanilla 
 
 ## 🛠️ Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Application structure |
-| CSS3 | Styling and responsive layout |
-| JavaScript | Application logic and DOM manipulation |
-| OMDb API | Movie search and movie information |
-| Local Storage | Persistent watchlist storage |
-| Vercel | Hosting and serverless API function |
-| Git & GitHub | Version control |
+| Technology    | Purpose                                |
+| ------------- | -------------------------------------- |
+| HTML5         | Application structure                  |
+| CSS3          | Styling and responsive layout          |
+| JavaScript    | Application logic and DOM manipulation |
+| OMDb API      | Movie search and movie information     |
+| Local Storage | Persistent watchlist storage           |
+| Vercel        | Hosting and serverless API function    |
+| Git & GitHub  | Version control                        |
 
 ## 🔌 API Integration
 
@@ -140,4 +143,4 @@ Second-year B.Sc. (CA) student | Aspiring Full-Stack Developer
 
 ---
 
-*Built as a hands-on JavaScript project to practise API integration, DOM manipulation, and client-side data management.*
+_Built as a hands-on JavaScript project to practise API integration, DOM manipulation, and client-side data management._
