@@ -40,18 +40,21 @@ body{
     cursor: pointer;
 }
 
+.search-movie{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap:1rem;
+    margin-top:-20px ;
 
-main{
-    position:relative;
-    max-width:800px;
-    top:-20px;
-    left:350px;
 }
+
+
 
 .search-icon{
     position: relative;
-    top:2px;
-    left: 30px;
+    top:10px;
+    left: 40px;
 }
 
 .search-input,
@@ -61,7 +64,7 @@ main{
 }
 
 .search-input{
-    width: 80%;
+    width: 500px;
     padding:0.835em;
     padding-left:2.5em ;
   
@@ -75,8 +78,7 @@ main{
 }
 
 .search-btn{
-    width:15%;
-    padding:0.75em 0.975em;
+    padding:0.75em 1.975em;
 }
 
 

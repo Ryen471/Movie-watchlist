@@ -130,7 +130,7 @@ function toggleHandler(){
   }else{
     title.textContent = 'Find Your Film'
     navigation.textContent = 'My Watchlist'
-    document.getElementById('search-movie').style.display='block'
+    document.getElementById('search-movie').style.display=''
     movies.innerHTML=`  <i class="fa-solid fa-film film-icon"> <p>Start exploring</p></i>`
      
 
