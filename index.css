@@ -39,7 +39,6 @@ body{
     font-size: 2rem;
     cursor: pointer;
 }
-
 .search-movie{
     display: flex;
     flex-direction: row;
@@ -48,8 +47,6 @@ body{
     margin-top:-20px ;
 
 }
-
-
 
 .search-icon{
     position: relative;
@@ -78,6 +75,7 @@ body{
 }
 
 .search-btn{
+    
     padding:0.75em 1.975em;
 }
 
@@ -118,7 +116,6 @@ p{
 .movie-card{
     display: flex;
     width: 70%;
-    
     margin: 0 auto;
     border-bottom: 1.5px solid #E5E7EB;
     padding:2.5em 6.25em;
@@ -138,7 +135,7 @@ p{
 .movie-length,
 .movie-genre,
 .movie-plot{
-    color: #ffff;
+    color: white;
 }
 
 .head{
@@ -164,7 +161,7 @@ p{
 .movie-timestamp{
     display: flex;
     align-items: center;
-    gap:2rem;
+    gap:1rem;
 }
 
 .watchlist-icon{
@@ -212,4 +209,25 @@ p{
 .link,
 .add-icon{
     color:#E5E7EB;
+}
+
+@media(max-width:1221px){
+
+    .movie-timestamp{
+        flex-direction: column;
+        align-items: flex-start;
+        gap:0.5rem;
+    }
+
+    .movie-length{
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+
+    .add-movie{
+        margin-bottom: 1em;
+    }
+
+   
+
 }
