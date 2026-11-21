@@ -131,7 +131,7 @@ function toggleHandler(){
     title.textContent = 'Find Your Film'
     navigation.textContent = 'My Watchlist'
     document.getElementById('search-movie').style.display=''
-    movies.innerHTML=`  <i class="fa-solid fa-film film-icon"> <p>Start exploring</p></i>`
+    movies.innerHTML=htmlTemplate || `<i class="fa-solid fa-film film-icon"><p>Start exploring</p></i>`
      
 
   }
