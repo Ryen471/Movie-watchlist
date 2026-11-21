@@ -211,26 +211,6 @@ p{
     color:#E5E7EB;
 }
 
-@media(max-width:1221px){
-
-    .movie-timestamp{
-        flex-direction: column;
-        align-items: flex-start;
-        gap:0.5rem;
-    }
-
-    .movie-length{
-        margin-bottom: 0;
-        padding-bottom: 0;
-    }
-
-    .add-movie{
-        margin-bottom: 1em;
-    }
-
-   
-
-}
 
 @media(max-width:440px){
     .title,
@@ -248,14 +228,37 @@ p{
 
     .film-icon p{
         font-size: 0.6rem;
-        color: #c7c9cd;
+        color: #606265;
     }
 
     .movie-card{
+    width: 100%;
     border-bottom: 1.5px solid #E5E7EB;
-    padding:2.5em 6.25em;
-    gap:2rem;
+    padding:2.5em 0.5em;
+    gap:1rem;
 }
 
+.movie-timestamp{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.movie-title,
+.movie-genre,
+.movie-length{
+    font-size: 0.7rem;
+}
+
+.add-movie-btn,
+.remove-movie-btn{
+    font-size:0.8rem ;
+
+}
+
+.movie-plot{
+    line-height: 20px;
+
+}
 
 }
