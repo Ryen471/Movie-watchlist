@@ -53,6 +53,11 @@ async function fetchHandler(){
         `<p class='error-line'>Unable to find what you are looking for.Please try another search</p>
         `
     }
+    else if(data.Error){
+        movies.innerHTML=
+        `<p class='error-line'>${data.Error}</p>
+        `
+    }
     else{
 
     for(let val of data.Search)
