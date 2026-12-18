@@ -24,7 +24,7 @@ movies.addEventListener('click',(e)=>{
 let watchlistItem
 function addToWatchList(id){
            watchlistItemObj.map(elem=>{
-            if(elem.imdbID!=id){
+            if(elem.imdbID!=id||watchlistItemObj.length<1){
                 watchlistItem =movieDataObj.find(elem=>{
                 return elem.imdbID===id
         })
