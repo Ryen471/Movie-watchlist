@@ -23,14 +23,14 @@ movies.addEventListener('click',(e)=>{
 
 let watchlistItem
 function addToWatchList(id){
-   watchlistItem.map(elem=>{
-        if(elem.imdbID!=id){
-            watchlistItem =movieDataObj.find(elem=>{
-            return elem.imdbID===id
+    watchlistItem.map(elem=>{
+        if(watchlistItem.length<1||elem.imdbID!=id)
+             watchlistItem =movieDataObj.find(elem=>{
+        return elem.imdbID===id
+    })  
     })
-            
-        }
-    })
+           
+    
     watchlistItemObj.unshift(watchlistItem) 
     localStorage.setItem('watchlist', JSON.stringify(watchlistItemObj))
 }
