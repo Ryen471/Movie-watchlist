@@ -30,7 +30,7 @@ function addToWatchList(id){
     
     watchlistItemObj.unshift(watchlistItem) 
     localStorage.setItem('watchlist', JSON.stringify(watchlistItemObj))
-    localStorage.clear()
+    
 }
 
 function removewatchList(id){
@@ -38,6 +38,7 @@ function removewatchList(id){
         return elem.imdbID!=id
     })
     localStorage.setItem('watchlist', JSON.stringify(watchlistItemObj))
+    localStorage.clear()
     rendermywatchlist()
    
 }
