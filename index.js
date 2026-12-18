@@ -26,11 +26,8 @@ function addToWatchList(id){
         watchlistItem =movieDataObj.find(elem=>{
         return elem.imdbID===id
     })
-            
-    
     watchlistItemObj.unshift(watchlistItem) 
     localStorage.setItem('watchlist', JSON.stringify(watchlistItemObj))
-    
 }
 
 function removewatchList(id){
@@ -38,7 +35,6 @@ function removewatchList(id){
         return elem.imdbID!=id
     })
     localStorage.setItem('watchlist', JSON.stringify(watchlistItemObj))
-    localStorage.clear()
     rendermywatchlist()
    
 }
