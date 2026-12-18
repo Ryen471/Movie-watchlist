@@ -30,6 +30,7 @@ function addToWatchList(id){
     
     watchlistItemObj.unshift(watchlistItem) 
     localStorage.setItem('watchlist', JSON.stringify(watchlistItemObj))
+    localStorage.clear()
 }
 
 function removewatchList(id){
