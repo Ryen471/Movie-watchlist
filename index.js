@@ -34,6 +34,12 @@ function removewatchList(id){
     watchlistItemObj=watchlistItemObj.filter(elem=>{
         return elem.imdbID!=id
     })
+
+    const isDuplicate = watchlistItemObj.some(
+        elem => elem && elem.imdbID === id
+    );
+
+    if (isDuplicate) return;
     localStorage.setItem('watchlist', JSON.stringify(watchlistItemObj))
     rendermywatchlist()
    
